@@ -1,6 +1,6 @@
 # Uruguay BPS 2026 election — live projection
 
-**Live dashboard:** https://bps-2026-proyeccion.vercel.app
+**Live dashboard:** https://bps-2026-proyeccion.vercel.app/?lang=en
 
 ![Dashboard](docs/screenshot.png)
 
